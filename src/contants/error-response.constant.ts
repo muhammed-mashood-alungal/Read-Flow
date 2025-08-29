@@ -14,5 +14,13 @@ export const ERROR_RESPONSES = {
   PASSWORD_REQUIRED: "Password is required",
   USERNAME_REQUIRED_MIN_3: "Username must be at least 3 characters long",
   EMAIL_INVALID: "Invalid email format",
-  PASSWORD_REQUIRED_MIN_6: "Password must be at least 6 characters long"
+  PASSWORD_REQUIRED_MIN_6: "Password must be at least 6 characters long",
+  BOOK_NOT_FOUND: "Book Not Found",
+  BOOK_OUT_OF_STOCK: "Book Out of Stock",
+  TITLE_REQUIRED: "Title is required",
+  AUTHOR_REQUIRED: "Author is required",
+  INVALID_YEAR: "Invalid published year",
+  STOCK_REQUIRED: "Stock is required",
+  INVALID_STOCK: "Invalid stock value",
+  GENRE_REQUIRED: "Genre is required"
 } as const;
